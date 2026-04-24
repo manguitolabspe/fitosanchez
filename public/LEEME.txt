@@ -1,0 +1,6 @@
+# Carpeta para imágenes de campaña
+Puedes subir aquí:
+- hero-fito.webp
+- perfil-fito.webp
+- talara-infra.webp
+- talara-obra.webp
